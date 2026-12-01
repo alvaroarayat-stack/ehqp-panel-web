@@ -2,6 +2,11 @@
 const types={tips:['Título','Comentario','Fuente / contacto'],contactos:['Nombre','Empresa','Cargo','Teléfono','Email','Foto (URL)','Notas / seguimiento'],reuniones:['Asunto','Fecha','Participantes','Compromisos'],oportunidades:['Oportunidad','Empresa','Estado','Próxima acción']};
 let tab='inicio';let db;try{db=JSON.parse(localStorage.getItem('ehqp_panel_v1'))||{}}catch(e){db={}};for(const t of Object.keys(types))db[t]??=[];
 const contactosIniciales=[
+["Jorge Riesco Valdivieso", "SONAMI", "Presidente", "", "", "", ""],
+["Macarena López Vila", "Aster Aceleradora", "Directora ejecutiva", "", "", "", ""],
+["Patricia Ibáñez Arellano", "Start-Up Chile by Corfo", "Local Ecosystem & Alumni Network Manager", "", "", "", ""],
+["Alejandra Núñez Fontecilla", "CORFO", "Subdirectora de Entorno para la Innovación", "", "", "", ""],
+["Josefa Villarroel", "OPEM", "Fundadora y especialista en programas de emprendimiento", "", "", "", ""],
 ['Carolina Rojas Gatica','Accresca','Por confirmar','','crojas@accresca.com','','Reunión EHQP 22-10-2026. Consejo: innovación minera debe tener alto impacto positivo y riesgo/interferencia operacional mínimos. Explorar vías de validación y ChileGlobal Ventures. Email alternativo: carolina.rojasga@gmail.com.'],
 ['Santiago Marín Cruchaga','CORFO','Relaciones Corporativas','','santiago.marin@corfo.cl','','Conversaciones sobre EHQP y socio estratégico para financiar prototipo industrial. Seguimiento: colaboración y contactos.'],
 ['Fernando Hentzschel Martínez','CORFO','Gerente de Capacidades Tecnológicas','','fhentzschel@corfo.cl','','Contacto para centros tecnológicos, CNP y ecosistema de innovación minera.'],
